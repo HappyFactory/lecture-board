@@ -1,0 +1,26 @@
+{
+  "name": "lecture-board",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:client": "vite build",
+    "build:server": "esbuild src/server/server.ts --bundle --platform=node --target=node22 --format=esm --outfile=dist/server/server.mjs --banner:js=\"import { createRequire as __cr } from 'module'; const require = __cr(import.meta.url);\"",
+    "build": "npm run build:client && npm run build:server"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.1.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4"
+  }
+}

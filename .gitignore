@@ -1,0 +1,26 @@
+# secrets and local env
+.env
+*.pem
+*.key
+secret.key
+
+# runtime data (class lists, board databases, uploads, Tailscale state)
+data/
+ts-state/
+backups/
+logs/
+*.log
+*.board.db
+*.board.db-wal
+*.board.db-shm
+
+# dependencies and build output
+node_modules/
+dist/
+app/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
